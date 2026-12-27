@@ -1,4 +1,17 @@
-# Peptide Signature Finder
+# Peptide Signature Finder v1.1
+
+##  What's new in v1.1
+
+- Sample files with a `mass` column are now accepted, as this README says. v1.0 rejected them.
+- A reference file without an m/z column now gives a clear message instead of an error.
+- Added example files in `examples`, and tests. Matching gives the same results as v1.0.
+
+##  Version history
+
+| Version | File | Changes |
+| --- | --- | --- |
+| v1.1 | `peptide_signature_finder.ipynb` | Changes listed above |
+| v1.0 | [`older_versions/peptide_signature_finder_v1.0.ipynb`](older_versions/peptide_signature_finder_v1.0.ipynb) | First version |
 
 A Python tool for analysing mass spectrometry data using bottom-up proteomics approach, featuring interactive file selection and peptide signature matching.
 
@@ -54,7 +67,7 @@ flowchart LR
 To use this tool, install the required dependencies:
 
 ```bash
-pip install pandas numpy
+pip install pandas notebook
 ```
 
 ##  Features
@@ -67,10 +80,10 @@ pip install pandas numpy
 
 ##  Usage
 
-The tool can be run directly from the command line:
+Open the notebook and run its first cell:
 
 ```bash
-python mass_spectra_analyzer.py
+jupyter notebook peptide_signature_finder.ipynb
 ```
 
 This will launch an interactive session where you'll be prompted to:
@@ -78,6 +91,8 @@ This will launch an interactive session where you'll be prompted to:
 1. Select your sample data CSV file
 2. Select your reference peptide signatures CSV file
 3. Enter the desired ppm tolerance (default: 10)
+
+To try it, select `examples/sample.csv` and then `examples/reference.csv`. PEPTIDE1 and PEPTIDE3 should match.
 
 ##  Required File Formats
 
@@ -166,7 +181,6 @@ This project is licensed under the MIT License. See `LICENSE` for details.
 The tool uses:
 
 - pandas for data manipulation
-- numpy for numerical operations
 - tkinter for file dialogs
 
 
